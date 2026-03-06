@@ -1,0 +1,217 @@
+.footer {
+  background: linear-gradient(135deg, #36aab9, #14565E);
+  color: white;
+  padding: 40px 20px 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* TOP SECTION */
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* COLUMN */
+.footer-col {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer-col h3 {
+  margin-bottom: 15px;
+  color: #ffeb3b;
+}
+
+.footer-col p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* LINKS */
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin: 8px 0;
+}
+
+.footer-col ul li a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #ffeb3b;
+}
+
+/* SUBSCRIBE */
+.subscribe {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.subscribe input {
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  flex: 1;
+}
+
+.subscribe button {
+  padding: 8px 14px;
+  border: none;
+  background: #ffeb3b;
+  color: black;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* SOCIAL ICONS */
+.social-icons {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.social-icons img {
+  width: 28px;
+  height: 28px;
+  transition: transform 0.3s;
+}
+
+.social-icons img:hover {
+  transform: scale(1.2);
+}
+
+/* ANIMATION AREA */
+.footer-animation {
+  position: relative;
+  margin-top: 30px;
+  height: 80px;
+  overflow: hidden;
+}
+
+.cycle {
+  position: absolute;
+  bottom: 0;
+  left: -100px;
+  width: 70px;
+  animation: cycleMove 12s linear infinite;
+}
+
+.car {
+  position: absolute;
+  bottom: 0;
+  right: -150px;
+  width: 120px;
+  animation: carMove 10s linear infinite;
+}
+
+/* ANIMATION */
+@keyframes cycleMove {
+  from {
+    left: -100px;
+  }
+  to {
+    left: 100%;
+  }
+}
+
+@keyframes carMove {
+  from {
+    right: -150px;
+  }
+  to {
+    right: 100%;
+  }
+}
+
+/* BOTTOM */
+.footer-bottom {
+  text-align: center;
+  margin-top: 25px;
+  border-top: 1px solid rgba(255,255,255,0.3);
+  padding-top: 15px;
+  font-size: 14px;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+
+  .footer-top {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .footer-col {
+    max-width: 400px;
+  }
+
+  .subscribe {
+    justify-content: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+
+  .footer {
+    padding: 30px 15px;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .footer-col {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .footer-col h3 {
+    font-size: 18px;
+  }
+
+  .footer-col p,
+  .footer-col ul li {
+    font-size: 13px;
+  }
+
+  .subscribe {
+    flex-direction: column;
+  }
+
+  .subscribe input,
+  .subscribe button {
+    width: 100%;
+  }
+
+  .footer-bottom {
+    font-size: 12px;
+  }
+
+  .cycle {
+    width: 50px;
+  }
+
+  .car {
+    width: 90px;
+  }
+
+}
